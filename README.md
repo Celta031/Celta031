@@ -25,3 +25,9 @@ A PowerShell script that uses the SonarQube API to find public projects and chan
 
 - [LinkedIn](https://www.linkedin.com/in/wesleyraphaelmartins)
 - [Email](mailto:wesleyraphael2003@gmail.com)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Celta031/Celta031/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Celta031/Celta031/output/pacman-contribution-graph.svg">
+  <img alt="Animated Pac-Man contribution graph" src="https://raw.githubusercontent.com/Celta031/Celta031/output/pacman-contribution-graph.svg">
+</picture>
